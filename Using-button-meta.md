@@ -1,7 +1,7 @@
-A button's meta is basically what tells the button what to do.
-Every button will have a `type` meta tag and a `action` meta tag.
+A button's meta is basically what tells the button what to do.  
+Every button will have a `type` meta tag and a `action` meta tag.  
 
-Here's a list of each `type` and what they do.
+Here's a list of each `type` and what they do.  
 Working:
 ```YAML
 summon:
@@ -19,13 +19,13 @@ move:
 look: #It is just applied to a joystick, the action isn't needed on this one
 ```
 
-Here's a list of additional tags that can be added
+Here's a list of additional tags that can be added  
 Added:
 ```YAML
 switchWindow: Scene as a string
 timeout: Button's cooldown in seconds
 ```
-
+  
 Planned:
 ```YAML
 enableButton: Button as a string
