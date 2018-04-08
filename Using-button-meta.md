@@ -24,6 +24,10 @@ Added:
 ```YAML
 switchWindow: Scene as a string
 timeout: Button's cooldown in seconds
+sendMessage: Message to send to player
+sendTitle: Title to send to player
+sendSubtitle: Subtitle to send to player
+sendActionTitle: Title to send to player's action bar
 ```
   
 Planned:
