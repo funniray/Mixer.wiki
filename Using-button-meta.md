@@ -20,6 +20,8 @@ summon:
   NBT (optional): The mob's NBT data
 runCommand:
   action: full command without slash
+runCommandAsServer:
+  action: full command without slash
 switchWindow:
   action: name of scene to switch to
 ```
