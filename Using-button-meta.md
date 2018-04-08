@@ -9,6 +9,8 @@ NOTE: All strings replace these variables:
 %CSL%: Comma separated list of players that pressed the button
 %HRL%: Human readable list of players that pressed the button (adds in an and, also removes duplicate pressers)
 ```  
+What's the difference?  
+![Difference](https://i.imgur.com/PDSVhyy.png)
   
 Here's a list of each `type` and what they do.  
 Working:
