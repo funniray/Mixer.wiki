@@ -1,5 +1,5 @@
 A button's meta is basically what tells the button what to do.  
-Every button will have a `type` meta tag and a `action` meta tag.  
+Every button can have a `type` meta tag and a `action` meta tag.  
   
 NOTE: All strings replace these variables:
 ```YAML
