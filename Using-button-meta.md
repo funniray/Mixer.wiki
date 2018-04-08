@@ -1,6 +1,15 @@
 A button's meta is basically what tells the button what to do.  
 Every button will have a `type` meta tag and a `action` meta tag.  
-
+  
+NOTE: All strings replace these variables:
+```YAML
+%streamer%: Replaces with the user name of the person running the command
+%presser%: The person who pressed the button
+%SSL%: Space separated list of players that pressed the button
+%CSL%: Comma separated list of players that pressed the button
+%HRL%: Human readable list of players that pressed the button (adds in an and, also removes duplicate pressers)
+```  
+  
 Here's a list of each `type` and what they do.  
 Working:
 ```YAML
