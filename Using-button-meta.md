@@ -28,6 +28,7 @@ sendMessage: Message to send to player
 sendTitle: Title to send to player
 sendSubtitle: Subtitle to send to player
 sendActionTitle: Title to send to player's action bar
+requiredClicks: How many times the button has to be clicked for the button to trigger anything
 ```
   
 Planned:
@@ -36,5 +37,4 @@ enableButton: Button as a string
 disableButton: Button as a string
 disableButtonAfter: Button as a string #If this button has switchWindow, it will switch all users back to the default scene after the button is disabled
   time: Time in seconds to disable that button
-requiredClicks: How many times the button has to be clicked for the button to trigger anything
 ```
