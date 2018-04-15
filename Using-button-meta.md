@@ -43,7 +43,7 @@ sendSubtitle: Subtitle to send to player
 sendActionTitle: Title to send to player's action bar
 requiredClicks: How many times the button has to be clicked for the button to trigger anything
 setTempSceneAll: Sets everyone's scene temporarily to this scene
-  setTempSceneAllTime (REQUIRED): Time that these scene is shown
+  setTempSceneAllTime (REQUIRED): Time that this scene is shown
 ```
   
 Planned:
