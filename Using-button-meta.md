@@ -1,6 +1,3 @@
-A button's meta is basically what tells the button what to do.  
-Every button can have a `type` meta tag and a `action` meta tag.  
-  
 NOTE: All strings replace these variables:
 ```YAML
 %streamer%: Replaces with the user name of the person running the command
@@ -11,6 +8,9 @@ NOTE: All strings replace these variables:
 ```  
 What's the difference?  
 ![Difference](https://i.imgur.com/PDSVhyy.png)
+  
+A button's meta is basically what tells the button what to do.  
+Every button can have a `type` meta tag and a `action` meta tag.  
   
 Here's a list of each `type` and what they do.  
 Working:
