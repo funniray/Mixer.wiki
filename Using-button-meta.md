@@ -42,6 +42,7 @@ sendTitle: Title to send to player
 sendSubtitle: Subtitle to send to player
 sendActionTitle: Title to send to player's action bar
 requiredClicks: How many times the button has to be clicked for the button to trigger anything
+resetScene: Boolean value if the button's scene should reset after it's clicked
 setTempSceneAll: Sets everyone's scene temporarily to this scene
   setTempSceneAllTime (REQUIRED): Time that this scene is shown
 ```
